@@ -1,0 +1,137 @@
+/* Basic styles for the chat */
+#chat {
+  width: 400px; /* cite: 11 */
+  height: 500px; /* cite: 11 */
+  overflow-y: scroll; /* cite: 11 */
+  border: 1px solid #ccc; /* cite: 11 */
+  padding: 10px; /* cite: 12 */
+  margin: 20px auto; /* cite: 12 */
+  background-color: #222831; /* cite: 12 */
+}
+
+.message {
+  margin: 10px 0; /* cite: 13 */
+  display: flex; /* cite: 13 */
+  align-items: center; /* cite: 13 */
+}
+
+.avatar {
+  width: 30px; /* The general size */
+  height: 30px; /* The general size */
+  border-radius: 50%; /* cite: 20 */
+  background-color: #ccc; /* cite: 19 */
+  margin-right: 10px; /* cite: 5 */
+}
+
+.text {
+  background-color: #f1f1f1; /* cite: 14 */
+  padding: 10px; /* cite: 14 */
+  border-radius: 5px; /* cite: 14 */
+  max-width: 70%; /* cite: 14 */
+}
+
+/* --- Dark Theme and Layout Styles from your Advanced CSS --- */
+
+.container {
+  width: 600px; /* cite: 16 */
+  margin: 50px auto; /* cite: 16 */
+  padding: 20px; /* cite: 16 */
+  border-radius: 10px; /* cite: 17 */
+  box-shadow: #64646f33 0px 7px 29px 0px; /* cite: 17 */
+  background: #31363F; /* cite: 17 */
+}
+
+.title {
+  text-align: center; /* cite: 17 */
+  font-size: 24px; /* cite: 17 */
+  font-weight: bold; /* cite: 17 */
+  color: #edf1f3; /* cite: 18 */
+}
+
+.chat {
+  height: 400px; /* cite: 18 */
+  overflow-y: scroll; /* cite: 18 */
+  margin: 20px 0; /* cite: 18 */
+  padding: 10px; /* cite: 18 */
+  border: 2px solid #545250; /* cite: 18 */
+  border-radius: 5px; /* cite: 19 */
+  background: #222831; /* cite: 19 */
+}
+
+/* User message alignment */
+.user {
+  justify-content: flex-end; /* cite: 19 */
+}
+
+/* Bot message alignment */
+.bot {
+  justify-content: flex-start; /* cite: 19 */
+}
+
+.avatar {
+  width: 50px; /* New size */
+  height: 50px; /* New size */
+  border-radius: 50%; /* cite: 20 */
+  margin: 0 10px; /* cite: 20 */
+}
+
+/* User Avatar (Image Reference) */
+.user .avatar {
+  order: 2; /* Puts the avatar on the right for the user */
+  background: url("avatar.jpeg"); /* **This line loads your user image** */
+  background-size: cover; /* cite: 20 */
+}
+
+/* Bot Avatar (Image Reference) */
+.bot .avatar {
+  order: 1; /* Puts the avatar on the left for the bot */
+  background: url("bot.jpeg"); /* **This line loads your bot image** */
+  background-size: cover; /* cite: 21 */
+}
+
+.text {
+  max-width: 70%; /* cite: 21 */
+  padding: 10px; /* cite: 21 */
+  border-radius: 10px; /* cite: 22 */
+  font-size: 16px; /* cite: 22 */
+  color: white; /* cite: 22 */
+}
+
+.user .text {
+  background: #4a4d52; /* New user bubble color */
+}
+
+.bot .text {
+  background: #8c8c8e; /* New bot bubble color */
+}
+
+.input {
+  position: relative; /* cite: 22 */
+  width: 100%; /* cite: 23 */
+  padding: 10px; /* cite: 23 */
+  margin: 10px 0; /* cite: 23 */
+  background-color: #44474a; /* cite: 23 */
+  border: 1px solid #666; /* cite: 23 */
+  border-radius: 5px; /* cite: 24 */
+  color: white; /* cite: 24 */
+  font-size: 14px; /* cite: 24 */
+}
+
+.input:focus {
+  outline: none; /* cite: 24 */
+}
+
+.button {
+  width: 100%; /* cite: 25 */
+  background-color: #4CAF50; /* cite: 25 */
+  border: none; /* cite: 25 */
+  padding: 10px; /* cite: 25 */
+  border-radius: 5px; /* cite: 25 */
+  font-size: 16px; /* cite: 25 */
+  color: white; /* cite: 25 */
+  cursor: pointer; /* cite: 25 */
+}
+
+.button:hover {
+  background-color: #45a049; /* cite: 25 */
+}
